@@ -1,0 +1,15 @@
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\InventoryLoggingSystem\bin\Debug\net9.0\InventoryLoggingSystem.exe
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\InventoryLoggingSystem\bin\Debug\net9.0\InventoryLoggingSystem.deps.json
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\InventoryLoggingSystem\bin\Debug\net9.0\InventoryLoggingSystem.runtimeconfig.json
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\InventoryLoggingSystem\bin\Debug\net9.0\InventoryLoggingSystem.dll
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\InventoryLoggingSystem\bin\Debug\net9.0\InventoryLoggingSystem.pdb
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\InventoryLoggingSystem\obj\Debug\net9.0\InventoryLoggingSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\InventoryLoggingSystem\obj\Debug\net9.0\InventoryLoggingSystem.AssemblyInfoInputs.cache
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\InventoryLoggingSystem\obj\Debug\net9.0\InventoryLoggingSystem.AssemblyInfo.cs
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\InventoryLoggingSystem\obj\Debug\net9.0\InventoryLoggingSystem.csproj.CoreCompileInputs.cache
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\InventoryLoggingSystem\obj\Debug\net9.0\InventoryLoggingSystem.sourcelink.json
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\InventoryLoggingSystem\obj\Debug\net9.0\InventoryLoggingSystem.dll
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\InventoryLoggingSystem\obj\Debug\net9.0\refint\InventoryLoggingSystem.dll
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\InventoryLoggingSystem\obj\Debug\net9.0\InventoryLoggingSystem.pdb
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\InventoryLoggingSystem\obj\Debug\net9.0\InventoryLoggingSystem.genruntimeconfig.cache
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\InventoryLoggingSystem\obj\Debug\net9.0\ref\InventoryLoggingSystem.dll
