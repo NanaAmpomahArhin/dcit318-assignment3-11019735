@@ -1,0 +1,15 @@
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\HealthCareSystem\bin\Debug\net9.0\HealthCareSystem.exe
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\HealthCareSystem\bin\Debug\net9.0\HealthCareSystem.deps.json
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\HealthCareSystem\bin\Debug\net9.0\HealthCareSystem.runtimeconfig.json
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\HealthCareSystem\bin\Debug\net9.0\HealthCareSystem.dll
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\HealthCareSystem\bin\Debug\net9.0\HealthCareSystem.pdb
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\HealthCareSystem\obj\Debug\net9.0\HealthCareSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\HealthCareSystem\obj\Debug\net9.0\HealthCareSystem.AssemblyInfoInputs.cache
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\HealthCareSystem\obj\Debug\net9.0\HealthCareSystem.AssemblyInfo.cs
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\HealthCareSystem\obj\Debug\net9.0\HealthCareSystem.csproj.CoreCompileInputs.cache
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\HealthCareSystem\obj\Debug\net9.0\HealthCareSystem.sourcelink.json
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\HealthCareSystem\obj\Debug\net9.0\HealthCareSystem.dll
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\HealthCareSystem\obj\Debug\net9.0\refint\HealthCareSystem.dll
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\HealthCareSystem\obj\Debug\net9.0\HealthCareSystem.pdb
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\HealthCareSystem\obj\Debug\net9.0\HealthCareSystem.genruntimeconfig.cache
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\HealthCareSystem\obj\Debug\net9.0\ref\HealthCareSystem.dll
