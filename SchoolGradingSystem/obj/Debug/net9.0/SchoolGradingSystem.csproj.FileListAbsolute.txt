@@ -1,0 +1,15 @@
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.AssemblyInfoInputs.cache
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.AssemblyInfo.cs
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.csproj.CoreCompileInputs.cache
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.sourcelink.json
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\SchoolGradingSystem\bin\Debug\net9.0\SchoolGradingSystem.exe
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\SchoolGradingSystem\bin\Debug\net9.0\SchoolGradingSystem.deps.json
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\SchoolGradingSystem\bin\Debug\net9.0\SchoolGradingSystem.runtimeconfig.json
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\SchoolGradingSystem\bin\Debug\net9.0\SchoolGradingSystem.dll
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\SchoolGradingSystem\bin\Debug\net9.0\SchoolGradingSystem.pdb
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.dll
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\SchoolGradingSystem\obj\Debug\net9.0\refint\SchoolGradingSystem.dll
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.pdb
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\SchoolGradingSystem\obj\Debug\net9.0\SchoolGradingSystem.genruntimeconfig.cache
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\SchoolGradingSystem\obj\Debug\net9.0\ref\SchoolGradingSystem.dll
