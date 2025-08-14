@@ -1,0 +1,15 @@
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\FinanceManagementSystem\bin\Debug\net9.0\FinaceManagementSystem.exe
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\FinanceManagementSystem\bin\Debug\net9.0\FinaceManagementSystem.deps.json
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\FinanceManagementSystem\bin\Debug\net9.0\FinaceManagementSystem.runtimeconfig.json
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\FinanceManagementSystem\bin\Debug\net9.0\FinaceManagementSystem.dll
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\FinanceManagementSystem\bin\Debug\net9.0\FinaceManagementSystem.pdb
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\FinanceManagementSystem\obj\Debug\net9.0\FinaceManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\FinanceManagementSystem\obj\Debug\net9.0\FinaceManagementSystem.AssemblyInfoInputs.cache
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\FinanceManagementSystem\obj\Debug\net9.0\FinaceManagementSystem.AssemblyInfo.cs
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\FinanceManagementSystem\obj\Debug\net9.0\FinaceManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\FinanceManagementSystem\obj\Debug\net9.0\FinaceManagementSystem.sourcelink.json
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\FinanceManagementSystem\obj\Debug\net9.0\FinaceManagementSystem.dll
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\FinanceManagementSystem\obj\Debug\net9.0\refint\FinaceManagementSystem.dll
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\FinanceManagementSystem\obj\Debug\net9.0\FinaceManagementSystem.pdb
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\FinanceManagementSystem\obj\Debug\net9.0\FinaceManagementSystem.genruntimeconfig.cache
+C:\Users\Nana Ampomah Arhin\Desktop\dcit318-assignment3-11019735\FinanceManagementSystem\obj\Debug\net9.0\ref\FinaceManagementSystem.dll
